@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Holiday Gift Planner</title>
+  <meta name="claude:search"
+    content="A festive Christmas gift checklist and budget planner. Add people, set a budget and gift ideas for each, and tick them off with a confetti celebration. A photo of a gold-decorated Christmas tree with falling snow behind with paper gift tags.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Nunito:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+
+<body>
+  <div class="photo" aria-hidden="true"></div>
+  <svg class="deco gifts" viewBox="0 0 460 130" aria-hidden="true">
+    <g>
+      <path fill="#c8293a" d="M40 55h90v75H40z" />
+      <path fill="#f2c14e" d="M78 55h14v75H78zM85 55Q50 20 62 50zM85 55Q120 20 108 50z" />
+    </g>
+    <g>
+      <path fill="#f2c14e" d="M180 75h105v55H180z" />
+      <path fill="#2e8b63" d="M225 75h15v55h-15zM232 75Q195 40 208 70zM232 75Q270 40 256 70z" />
+    </g>
+    <g>
+      <path fill="#3a6ea8" d="M340 40h75v90h-75z" />
+      <path fill="#fffaf0" d="M371 40h13v90h-13zM377 40Q345 8 355 36zM377 40Q410 8 399 36z" />
+    </g>
+  </svg>
+  <main>
+    <h1>🎄 Gift list</h1>
+    <section class="card total">
+      Overall budget <b id="total"></b>
+      <div id="progress"></div>
+      <label>Currency <select id="cur">
+          <option>€</option>
+          <option>£</option>
+          <option>$</option>
+        </select></label>
+    </section>
+    <div id="list"></div>
+    <button id="add">Add a person</button>
+
+    <footer style="text-align:center;color:#cdcccc;margin-top:1.5rem;text-shadow:0 2px 6px #000">
+      This AI project was coded by <strong><a href="https://github.com/CharllieeBM/" target="_blank" rel="noopener" style="color:#f2c14e">Charllotte
+          Blackwell-Maleshkov</strong></a> using Claude and is open sourced on <a href="" target="_blank" rel="noopener" style="color:#f2c14e">Github</a> and
+      is hosted with <a href="" target="_blank" rel="noopener" style="color:#f2c14e">Netlify</a>.
+    </footer>
+
+  </main>
+  <div id="toast" role="status"></div>
+  <script src="/src/script.js"></script>
+</body>
+
+</html>
